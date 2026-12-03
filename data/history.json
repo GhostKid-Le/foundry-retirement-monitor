@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "records": [
     {
       "model": "Cohere-parse-v5",
@@ -107,17 +107,6 @@
       "retirement_date": "2026-12-04",
       "replacement": "—",
       "raw_retirement_date": "2026-12-04",
-      "conflict": "No",
-      "conflict_note": "",
-      "is_new": false
-    },
-    {
-      "model": "DeepSeek-V4-Flash-0731",
-      "version": "2026-07-31",
-      "lifecycle": "Preview",
-      "retirement_date": "2026-12-03",
-      "replacement": "—",
-      "raw_retirement_date": "2026-12-03",
       "conflict": "No",
       "conflict_note": "",
       "is_new": false
