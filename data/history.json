@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "records": [
     {
       "model": "Cohere-parse-v5",
@@ -96,17 +96,6 @@
       "retirement_date": "2026-12-08",
       "replacement": "—",
       "raw_retirement_date": "2026-12-08",
-      "conflict": "No",
-      "conflict_note": "",
-      "is_new": false
-    },
-    {
-      "model": "MAI-Transcribe-2-Streaming",
-      "version": "2026-08-06",
-      "lifecycle": "Preview",
-      "retirement_date": "2026-12-04",
-      "replacement": "—",
-      "raw_retirement_date": "2026-12-04",
       "conflict": "No",
       "conflict_note": "",
       "is_new": false
