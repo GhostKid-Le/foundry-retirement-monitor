@@ -1,6 +1,28 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "records": [
+    {
+      "model": "FLUX-1.1-pro",
+      "version": "1",
+      "lifecycle": "GA",
+      "retirement_date": "2027-01-05",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-05",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
+    {
+      "model": "FLUX.1-Kontext-pro",
+      "version": "1",
+      "lifecycle": "GA",
+      "retirement_date": "2027-01-05",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-05",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
     {
       "model": "Cohere-parse-v5",
       "version": "1",
