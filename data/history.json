@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "records": [
     {
       "model": "FLUX-1.1-pro",
@@ -24,30 +24,8 @@
       "is_new": false
     },
     {
-      "model": "Cohere-parse-v5",
-      "version": "1",
-      "lifecycle": "Preview",
-      "retirement_date": "2026-12-15",
-      "replacement": "—",
-      "raw_retirement_date": "2026-12-15",
-      "conflict": "No",
-      "conflict_note": "",
-      "is_new": false
-    },
-    {
       "model": "DeepSeek-V4-Pro-0813",
       "version": "2026-08-13",
-      "lifecycle": "Preview",
-      "retirement_date": "2026-12-15",
-      "replacement": "—",
-      "raw_retirement_date": "2026-12-15",
-      "conflict": "No",
-      "conflict_note": "",
-      "is_new": false
-    },
-    {
-      "model": "DeepSeek-V4.1-Flash",
-      "version": "2026-09-10",
       "lifecycle": "Preview",
       "retirement_date": "2026-12-15",
       "replacement": "—",
