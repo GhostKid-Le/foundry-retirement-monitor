@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "records": [
     {
       "model": "FLUX-1.1-pro",
@@ -85,17 +85,6 @@
       "retirement_date": "2026-12-09",
       "replacement": "mistral-medium-3-5",
       "raw_retirement_date": "2026-12-09",
-      "conflict": "No",
-      "conflict_note": "",
-      "is_new": false
-    },
-    {
-      "model": "gpt-chat-latest",
-      "version": "2026-05-28",
-      "lifecycle": "Preview",
-      "retirement_date": "2026-12-08",
-      "replacement": "—",
-      "raw_retirement_date": "2026-12-08",
       "conflict": "No",
       "conflict_note": "",
       "is_new": false
