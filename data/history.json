@@ -1,6 +1,39 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "records": [
+    {
+      "model": "claude-opus-5-5-fast",
+      "version": "2",
+      "lifecycle": "GA",
+      "retirement_date": "2027-01-15",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-15",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
+    {
+      "model": "Cohere-parse-v5",
+      "version": "1",
+      "lifecycle": "Preview",
+      "retirement_date": "2027-01-15",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-15",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
+    {
+      "model": "gpt-4o",
+      "version": "2024-05-13",
+      "lifecycle": "Deprecated",
+      "retirement_date": "2027-01-14",
+      "replacement": "gpt-5.1 (2025-11-13)",
+      "raw_retirement_date": "2027-01-14 2",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
     {
       "model": "gpt-chat-latest",
       "version": "2026-08-06",
@@ -30,17 +63,6 @@
       "retirement_date": "2027-01-05",
       "replacement": "—",
       "raw_retirement_date": "2027-01-05",
-      "conflict": "No",
-      "conflict_note": "",
-      "is_new": false
-    },
-    {
-      "model": "DeepSeek-V4-Pro-0813",
-      "version": "2026-08-13",
-      "lifecycle": "Preview",
-      "retirement_date": "2026-12-15",
-      "replacement": "—",
-      "raw_retirement_date": "2026-12-15",
       "conflict": "No",
       "conflict_note": "",
       "is_new": false
