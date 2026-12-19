@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "records": [
     {
       "model": "Phi-4",
@@ -10,7 +10,7 @@
       "raw_retirement_date": "2027-01-17",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "Phi-4-mini-instruct",
@@ -21,7 +21,7 @@
       "raw_retirement_date": "2027-01-17",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "Phi-4-mini-reasoning",
@@ -32,7 +32,7 @@
       "raw_retirement_date": "2027-01-17",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "Phi-4-multimodal-instruct",
@@ -43,7 +43,7 @@
       "raw_retirement_date": "2027-01-17",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "Phi-4-reasoning",
@@ -54,7 +54,7 @@
       "raw_retirement_date": "2027-01-17",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "claude-opus-5-5-fast",
