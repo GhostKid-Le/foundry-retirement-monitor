@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "records": [
     {
       "model": "FLUX.2-flex",
@@ -10,7 +10,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "FLUX.2-pro",
@@ -21,7 +21,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "gpt-4o-mini-transcribe",
@@ -32,7 +32,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "gpt-4o-mini-tts",
@@ -43,7 +43,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "gpt-realtime-2",
@@ -54,7 +54,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "tts",
@@ -65,7 +65,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "tts-hd",
@@ -76,7 +76,7 @@
       "raw_retirement_date": "2027-01-20",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "Phi-4",
