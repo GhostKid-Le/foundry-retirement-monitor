@@ -1,6 +1,17 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "records": [
+    {
+      "model": "Kimi-K2.5",
+      "version": "1",
+      "lifecycle": "Preview",
+      "retirement_date": "2027-01-26",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-26",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
     {
       "model": "FLUX.2-flex",
       "version": "1",
