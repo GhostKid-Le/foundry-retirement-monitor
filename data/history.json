@@ -1,6 +1,28 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "records": [
+    {
+      "model": "model-router",
+      "version": "2025-05-19",
+      "lifecycle": "Preview",
+      "retirement_date": "2027-01-27",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-27",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
+    {
+      "model": "model-router",
+      "version": "2025-08-07",
+      "lifecycle": "Preview",
+      "retirement_date": "2027-01-27",
+      "replacement": "—",
+      "raw_retirement_date": "2027-01-27",
+      "conflict": "No",
+      "conflict_note": "",
+      "is_new": true
+    },
     {
       "model": "Kimi-K2.5",
       "version": "1",
@@ -10,7 +32,7 @@
       "raw_retirement_date": "2027-01-26",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "FLUX.2-flex",
