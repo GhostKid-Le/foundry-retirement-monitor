@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "records": [
     {
       "model": "model-router",
@@ -10,7 +10,7 @@
       "raw_retirement_date": "2027-01-27",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "model-router",
@@ -21,7 +21,7 @@
       "raw_retirement_date": "2027-01-27",
       "conflict": "No",
       "conflict_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "model": "Kimi-K2.5",
